@@ -19,7 +19,7 @@ export default function ChatWindow() {
             <div className="flex min-h-0 min-w-0 flex-1 flex-col">
                 <MessageList messages={messages} isLoading={isLoading} />
                 <div>
-                    <SuggestedChips suggestions={['Common Cold', 'Flu', 'Fever']} onSelect={(s) => { sendMessage(s, selectedDiseaseEnum ?? "") }} />
+                    {/* <SuggestedChips suggestions={['Common Cold', 'Flu', 'Fever']} onSelect={(s) => { sendMessage(s, selectedDiseaseEnum ?? "") }} /> */}
                     <ChatInput onSend={(message) => sendMessage(message, selectedDiseaseEnum ?? "")} onClearChat={clearChat} disabled={isLoading} />
                 </div>
             </div>
