@@ -49,14 +49,7 @@ export default function ChatInputField({ onSend, onClearChat, disabled = false }
                 <Button type="submit" size="icon" disabled={disabled || !text.trim()} aria-label="Send">
                     <SendHorizontal className="h-4 w-4" />
                 </Button>
-                <button
-                    type="button"
-                    onClick={onClearChat}
-                    disabled={false}
-                    className="rounded-xl bg-red-500 px-2 font-medium text-white hover:bg-red-600 disabled:opacity-40"
-                >
-                    New Chat
-                </button>
+
             </div>
         </form>
 
