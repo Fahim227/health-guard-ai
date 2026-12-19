@@ -10,6 +10,7 @@ export default function Header() {
             <nav className="flex gap-4 text-sm">
                 <Link href="/" className="hover:underline">Home</Link>
                 <Link href="/chat" className="hover:underline">Chat</Link>
+                <Link href="/ingest" className="hover:underline">Ingest</Link>
                 <Link href="/about" className="hover:underline">About</Link>
                 <ThemeToggle />
             </nav>
